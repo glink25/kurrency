@@ -4,6 +4,8 @@ A lightweight Node.js tool for archiving currency exchange rates from the Europe
 
 一个用于获取并归档欧洲央行（ECB）汇率数据到结构化 JSON 文件的轻量级 Node.js 工具。
 
+[Project overview on Link AI](https://www.linkai.work/en/kurrency) · [中文项目介绍](https://www.linkai.work/kurrency)
+
 ## Features / 功能
 
   * **Source**: Fetches data directly from ECB (European Central Bank).
